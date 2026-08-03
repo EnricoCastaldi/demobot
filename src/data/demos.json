@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "realEstate",
+    "accent": "violet",
+    "welcome": {
+      "en": "Welcome. I’ll prepare a personalised shortlist of premium properties. Let’s start with your main objective.",
+      "pl": "Dzień dobry. Przygotuję spersonalizowaną listę nieruchomości premium. Zacznijmy od głównego celu zakupu."
+    },
+    "steps": [
+      {
+        "id": "purpose",
+        "question": {
+          "en": "What is the main purpose of the purchase?",
+          "pl": "Jaki jest główny cel zakupu?"
+        },
+        "options": [
+          {
+            "value": "residence",
+            "label": {
+              "en": "Primary residence",
+              "pl": "Główne miejsce zamieszkania"
+            },
+            "score": {
+              "fit": 7,
+              "intent": 7,
+              "urgency": 3
+            }
+          },
+          {
+            "value": "holiday",
+            "label": {
+              "en": "Holiday home",
+              "pl": "Dom wakacyjny"
+            },
+            "score": {
+              "fit": 7,
+              "intent": 6,
+              "urgency": 3
+            }
+          },
+          {
+            "value": "investment",
+            "label": {
+              "en": "Investment",
+              "pl": "Inwestycja"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 4
+            }
+          },
+          {
+            "value": "exploring",
+            "label": {
+              "en": "Exploring options",
+              "pl": "Rozpoznaję możliwości"
+            },
+            "score": {
+              "fit": 4,
+              "intent": 2,
+              "urgency": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "budget",
+        "question": {
+          "en": "What investment range are you considering?",
+          "pl": "Jaki przedział budżetowy bierzesz pod uwagę?"
+        },
+        "options": [
+          {
+            "value": "350-600",
+            "label": {
+              "en": "€350k–€600k",
+              "pl": "350–600 tys. €"
+            },
+            "score": {
+              "fit": 5,
+              "intent": 5,
+              "urgency": 2
+            }
+          },
+          {
+            "value": "600-1000",
+            "label": {
+              "en": "€600k–€1m",
+              "pl": "600 tys.–1 mln €"
+            },
+            "score": {
+              "fit": 7,
+              "intent": 7,
+              "urgency": 3
+            }
+          },
+          {
+            "value": "1000-2000",
+            "label": {
+              "en": "€1m–€2m",
+              "pl": "1–2 mln €"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 4
+            }
+          },
+          {
+            "value": "2000+",
+            "label": {
+              "en": "€2m+",
+              "pl": "Powyżej 2 mln €"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "location",
+        "question": {
+          "en": "Which location is the strongest match for your plans?",
+          "pl": "Która lokalizacja najlepiej odpowiada Twoim planom?"
+        },
+        "options": [
+          {
+            "value": "marbella",
+            "label": {
+              "en": "Marbella",
+              "pl": "Marbella"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 4,
+              "urgency": 2
+            }
+          },
+          {
+            "value": "costa-blanca",
+            "label": {
+              "en": "Costa Blanca",
+              "pl": "Costa Blanca"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 4,
+              "urgency": 2
+            }
+          },
+          {
+            "value": "mallorca",
+            "label": {
+              "en": "Mallorca",
+              "pl": "Majorka"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 4,
+              "urgency": 2
+            }
+          },
+          {
+            "value": "flexible",
+            "label": {
+              "en": "I’m flexible",
+              "pl": "Jestem otwarty/a"
+            },
+            "score": {
+              "fit": 5,
+              "intent": 3,
+              "urgency": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "question": {
+          "en": "When would you ideally like to complete the purchase?",
+          "pl": "Kiedy najlepiej chciałbyś/chciałabyś sfinalizować zakup?"
+        },
+        "options": [
+          {
+            "value": "0-3",
+            "label": {
+              "en": "Within 3 months",
+              "pl": "W ciągu 3 miesięcy"
+            },
+            "score": {
+              "fit": 4,
+              "intent": 10,
+              "urgency": 10
+            }
+          },
+          {
+            "value": "3-6",
+            "label": {
+              "en": "Within 6 months",
+              "pl": "W ciągu 6 miesięcy"
+            },
+            "score": {
+              "fit": 4,
+              "intent": 8,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "6-12",
+            "label": {
+              "en": "Within 12 months",
+              "pl": "W ciągu 12 miesięcy"
+            },
+            "score": {
+              "fit": 3,
+              "intent": 6,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "research",
+            "label": {
+              "en": "Just researching",
+              "pl": "Na razie analizuję"
+            },
+            "score": {
+              "fit": 2,
+              "intent": 2,
+              "urgency": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "question": {
+          "en": "What would be the most useful next step?",
+          "pl": "Jaki kolejny krok byłby najbardziej pomocny?"
+        },
+        "options": [
+          {
+            "value": "viewing",
+            "label": {
+              "en": "Arrange a private viewing",
+              "pl": "Umów prywatną prezentację"
+            },
+            "score": {
+              "fit": 5,
+              "intent": 10,
+              "urgency": 10
+            }
+          },
+          {
+            "value": "call",
+            "label": {
+              "en": "Speak with an advisor",
+              "pl": "Rozmowa z doradcą"
+            },
+            "score": {
+              "fit": 4,
+              "intent": 9,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "email",
+            "label": {
+              "en": "Receive a shortlist",
+              "pl": "Otrzymaj listę ofert"
+            },
+            "score": {
+              "fit": 3,
+              "intent": 6,
+              "urgency": 4
+            }
+          },
+          {
+            "value": "browse",
+            "label": {
+              "en": "Continue browsing",
+              "pl": "Przeglądaj dalej"
+            },
+            "score": {
+              "fit": 2,
+              "intent": 2,
+              "urgency": 1
+            }
+          }
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "marbella-villa",
+        "name": {
+          "en": "Sea View Villa — Marbella",
+          "pl": "Willa z widokiem na morze — Marbella"
+        },
+        "category": {
+          "en": "Luxury villa",
+          "pl": "Luksusowa willa"
+        },
+        "price": "€1,650,000",
+        "criteria": {
+          "location": [
+            "marbella",
+            "flexible"
+          ],
+          "budget": [
+            "1000-2000",
+            "2000+"
+          ],
+          "purpose": [
+            "residence",
+            "holiday",
+            "investment"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Strong fit for Marbella buyers",
+            "Premium sea-view positioning",
+            "Suitable for living or investment"
+          ],
+          "pl": [
+            "Mocne dopasowanie do Marbelli",
+            "Segment premium z widokiem na morze",
+            "Dobra opcja do zamieszkania lub inwestycji"
+          ]
+        }
+      },
+      {
+        "id": "costa-penthouse",
+        "name": {
+          "en": "Panoramic Penthouse — Costa Blanca",
+          "pl": "Penthouse panoramiczny — Costa Blanca"
+        },
+        "category": {
+          "en": "Penthouse",
+          "pl": "Penthouse"
+        },
+        "price": "€780,000",
+        "criteria": {
+          "location": [
+            "costa-blanca",
+            "flexible"
+          ],
+          "budget": [
+            "600-1000",
+            "1000-2000"
+          ],
+          "purpose": [
+            "holiday",
+            "investment",
+            "residence"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Within the selected investment range",
+            "Low-maintenance premium property",
+            "Strong holiday-rental potential"
+          ],
+          "pl": [
+            "Mieści się w wybranym budżecie",
+            "Nieruchomość premium o niskich kosztach obsługi",
+            "Duży potencjał najmu wakacyjnego"
+          ]
+        }
+      },
+      {
+        "id": "mallorca-finca",
+        "name": {
+          "en": "Contemporary Finca — Mallorca",
+          "pl": "Nowoczesna finca — Majorka"
+        },
+        "category": {
+          "en": "Private estate",
+          "pl": "Prywatna posiadłość"
+        },
+        "price": "€2,450,000",
+        "criteria": {
+          "location": [
+            "mallorca",
+            "flexible"
+          ],
+          "budget": [
+            "2000+"
+          ],
+          "purpose": [
+            "residence",
+            "holiday"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Excellent privacy and lifestyle fit",
+            "Matches high-value purchase profile",
+            "Ideal for a premium second home"
+          ],
+          "pl": [
+            "Bardzo dobre dopasowanie pod kątem prywatności",
+            "Pasuje do profilu zakupu premium",
+            "Idealna jako luksusowy drugi dom"
+          ]
+        }
+      },
+      {
+        "id": "estepona-apartment",
+        "name": {
+          "en": "Beachfront Residence — Estepona",
+          "pl": "Apartament przy plaży — Estepona"
+        },
+        "category": {
+          "en": "Modern apartment",
+          "pl": "Nowoczesny apartament"
+        },
+        "price": "€545,000",
+        "criteria": {
+          "location": [
+            "marbella",
+            "costa-blanca",
+            "flexible"
+          ],
+          "budget": [
+            "350-600",
+            "600-1000"
+          ],
+          "purpose": [
+            "holiday",
+            "investment"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Accessible entry into the premium coast market",
+            "Beachfront lifestyle",
+            "Suitable for seasonal rental"
+          ],
+          "pl": [
+            "Atrakcyjne wejście w segment premium na wybrzeżu",
+            "Lokalizacja przy plaży",
+            "Dobra opcja pod wynajem sezonowy"
+          ]
+        }
+      }
+    ],
+    "actions": {
+      "priority": {
+        "en": "Contact this buyer within 15 minutes",
+        "pl": "Skontaktuj się z kupującym w ciągu 15 minut"
+      },
+      "qualified": {
+        "en": "Assign a property advisor today",
+        "pl": "Przydziel doradcę nieruchomości jeszcze dziś"
+      },
+      "warm": {
+        "en": "Send the shortlist and schedule follow-up",
+        "pl": "Wyślij listę ofert i zaplanuj follow-up"
+      },
+      "cold": {
+        "en": "Add to a market education sequence",
+        "pl": "Dodaj do sekwencji edukacyjnej o rynku"
+      }
+    }
+  },
+  {
+    "id": "dietPlanning",
+    "accent": "lime",
+    "welcome": {
+      "en": "I can use historical diets, menus, dishes, meals and material costs to prepare a new menu or optimise an existing one.",
+      "pl": "Mogę wykorzystać historyczne diety, jadłospisy, potrawy, posiłki i koszty surowców, aby przygotować nowy jadłospis lub zoptymalizować istniejący."
+    },
+    "dataSources": [
+      {
+        "en": "Materials",
+        "pl": "Surowce"
+      },
+      {
+        "en": "Dishes",
+        "pl": "Potrawy"
+      },
+      {
+        "en": "Diets and parameters",
+        "pl": "Diety i parametry"
+      },
+      {
+        "en": "Diet menus",
+        "pl": "Jadłospisy diet"
+      },
+      {
+        "en": "Meals",
+        "pl": "Posiłki"
+      }
+    ],
+    "ui": {
+      "assistantStatus": {
+        "en": "Diet and menu generation demo",
+        "pl": "Demo generowania diet i jadłospisów"
+      },
+      "scoreLabel": {
+        "en": "Data readiness",
+        "pl": "Gotowość danych"
+      },
+      "potentialLabel": {
+        "en": "Generation readiness",
+        "pl": "Gotowość generowania"
+      },
+      "recommendationLabel": {
+        "en": "Suggested output",
+        "pl": "Sugerowany wynik"
+      },
+      "contactPrompt": {
+        "en": "Recommended system action",
+        "pl": "Rekomendowane działanie systemu"
+      },
+      "completionMessage": {
+        "en": "The request is ready. Below is the proposed output based on the selected historical data and constraints.",
+        "pl": "Zapytanie jest gotowe. Poniżej znajduje się proponowany wynik oparty na wybranych danych historycznych i ograniczeniach."
+      },
+      "emptyHint": {
+        "en": "Choose the first option to define what should be generated from historical data.",
+        "pl": "Wybierz pierwszą opcję, aby określić, co ma zostać wygenerowane na podstawie danych historycznych."
+      },
+      "dimensionLabels": {
+        "fit": {
+          "en": "Relevance",
+          "pl": "Trafność"
+        },
+        "intent": {
+          "en": "Specificity",
+          "pl": "Precyzja"
+        },
+        "urgency": {
+          "en": "Priority",
+          "pl": "Priorytet"
+        }
+      },
+      "tierLabels": {
+        "cold": {
+          "en": "Exploratory",
+          "pl": "Wstępne"
+        },
+        "warm": {
+          "en": "Defined",
+          "pl": "Określone"
+        },
+        "qualified": {
+          "en": "Ready",
+          "pl": "Gotowe"
+        },
+        "priority": {
+          "en": "Priority",
+          "pl": "Priorytetowe"
+        }
+      }
+    },
+    "steps": [
+      {
+        "id": "task",
+        "question": {
+          "en": "What should the assistant prepare?",
+          "pl": "Co asystent powinien przygotować?"
+        },
+        "options": [
+          {
+            "value": "new-menu",
+            "label": {
+              "en": "Generate a new diet menu",
+              "pl": "Wygeneruj nowy jadłospis diety"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 9,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "new-dishes",
+            "label": {
+              "en": "Create new dishes",
+              "pl": "Utwórz nowe potrawy"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 8,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "cost-optimisation",
+            "label": {
+              "en": "Optimise menu cost",
+              "pl": "Zoptymalizuj koszt jadłospisu"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "parameter-check",
+            "label": {
+              "en": "Check diet parameters",
+              "pl": "Sprawdź parametry diety"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 7,
+              "urgency": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "diet",
+        "question": {
+          "en": "Which diet should the result support?",
+          "pl": "Jakiej diety ma dotyczyć wynik?"
+        },
+        "options": [
+          {
+            "value": "standard",
+            "label": {
+              "en": "Standard balanced diet",
+              "pl": "Standardowa dieta zbilansowana"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 6,
+              "urgency": 3
+            }
+          },
+          {
+            "value": "diabetic",
+            "label": {
+              "en": "Diabetic diet",
+              "pl": "Dieta cukrzycowa"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 8,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "gluten-free",
+            "label": {
+              "en": "Gluten-free diet",
+              "pl": "Dieta bezglutenowa"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 8,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "multi-diet",
+            "label": {
+              "en": "Compare several diets",
+              "pl": "Porównaj kilka diet"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 9,
+              "urgency": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "question": {
+          "en": "Which historical data should be used as the reference?",
+          "pl": "Jakie dane historyczne mają być punktem odniesienia?"
+        },
+        "options": [
+          {
+            "value": "30-days",
+            "label": {
+              "en": "Last 30 days",
+              "pl": "Ostatnie 30 dni"
+            },
+            "score": {
+              "fit": 7,
+              "intent": 7,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "same-season",
+            "label": {
+              "en": "Same season last year",
+              "pl": "Ten sam sezon w poprzednim roku"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "selected-period",
+            "label": {
+              "en": "Selected historical period",
+              "pl": "Wybrany okres historyczny"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "all-history",
+            "label": {
+              "en": "All available history",
+              "pl": "Cała dostępna historia"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 7,
+              "urgency": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "constraint",
+        "question": {
+          "en": "What should be prioritised when generating the result?",
+          "pl": "Co powinno mieć najwyższy priorytet podczas generowania wyniku?"
+        },
+        "options": [
+          {
+            "value": "lowest-cost",
+            "label": {
+              "en": "Lowest possible cost",
+              "pl": "Najniższy możliwy koszt"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "nutrition",
+            "label": {
+              "en": "Diet parameter compliance",
+              "pl": "Zgodność z parametrami diety"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 7
+            }
+          },
+          {
+            "value": "stock",
+            "label": {
+              "en": "Use available materials",
+              "pl": "Wykorzystanie dostępnych surowców"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "variety",
+            "label": {
+              "en": "Variety and fewer repetitions",
+              "pl": "Różnorodność i mniej powtórzeń"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 7,
+              "urgency": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "output",
+        "question": {
+          "en": "Which output should be generated?",
+          "pl": "Jaki wynik powinien zostać wygenerowany?"
+        },
+        "options": [
+          {
+            "value": "7-day-menu",
+            "label": {
+              "en": "7-day menu",
+              "pl": "Jadłospis na 7 dni"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 9,
+              "urgency": 7
+            }
+          },
+          {
+            "value": "14-day-menu",
+            "label": {
+              "en": "14-day menu",
+              "pl": "Jadłospis na 14 dni"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 9,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "dish-cost-list",
+            "label": {
+              "en": "Dish list with unit costs",
+              "pl": "Lista potraw z kosztami jednostkowymi"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 10,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "comparison-report",
+            "label": {
+              "en": "Historical comparison report",
+              "pl": "Raport porównawczy z historią"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 6
+            }
+          }
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "balanced-menu",
+        "name": {
+          "en": "Optimised 7-day balanced menu",
+          "pl": "Zoptymalizowany 7-dniowy jadłospis zbilansowany"
+        },
+        "category": {
+          "en": "Generated diet menu",
+          "pl": "Wygenerowany jadłospis diety"
+        },
+        "price": "Estimated: 11.40 PLN / person",
+        "criteria": {
+          "task": [
+            "new-menu",
+            "cost-optimisation"
+          ],
+          "diet": [
+            "standard",
+            "multi-diet"
+          ],
+          "constraint": [
+            "lowest-cost",
+            "nutrition",
+            "variety"
+          ],
+          "output": [
+            "7-day-menu",
+            "14-day-menu"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Uses previous menus and dish history",
+            "Keeps diet parameters within configured limits",
+            "Balances menu variety with material cost"
+          ],
+          "pl": [
+            "Wykorzystuje historię jadłospisów i potraw",
+            "Zachowuje parametry diety w ustalonych limitach",
+            "Łączy różnorodność jadłospisu z kosztem surowców"
+          ]
+        }
+      },
+      {
+        "id": "low-cost-dishes",
+        "name": {
+          "en": "Low-cost dish optimisation set",
+          "pl": "Zestaw potraw zoptymalizowanych kosztowo"
+        },
+        "category": {
+          "en": "Dish and cost optimisation",
+          "pl": "Optymalizacja potraw i kosztów"
+        },
+        "price": "Projected saving: 9.6%",
+        "criteria": {
+          "task": [
+            "new-dishes",
+            "cost-optimisation"
+          ],
+          "constraint": [
+            "lowest-cost",
+            "stock"
+          ],
+          "output": [
+            "dish-cost-list",
+            "comparison-report"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Compares material prices and historical usage",
+            "Suggests dishes with a lower cost per portion",
+            "Can favour materials already available in stock"
+          ],
+          "pl": [
+            "Porównuje ceny surowców i ich historyczne zużycie",
+            "Proponuje potrawy o niższym koszcie porcji",
+            "Może preferować surowce już dostępne w magazynie"
+          ]
+        }
+      },
+      {
+        "id": "special-diet-menu",
+        "name": {
+          "en": "Special-diet menu with parameter validation",
+          "pl": "Jadłospis diety specjalnej z walidacją parametrów"
+        },
+        "category": {
+          "en": "Diet-compliant generation",
+          "pl": "Generowanie zgodne z dietą"
+        },
+        "price": "14-day validated plan",
+        "criteria": {
+          "task": [
+            "new-menu",
+            "parameter-check"
+          ],
+          "diet": [
+            "diabetic",
+            "gluten-free",
+            "multi-diet"
+          ],
+          "constraint": [
+            "nutrition"
+          ],
+          "output": [
+            "7-day-menu",
+            "14-day-menu",
+            "comparison-report"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Checks selected diet parameters before proposing dishes",
+            "Finds historically accepted menu structures",
+            "Highlights missing or conflicting parameters"
+          ],
+          "pl": [
+            "Sprawdza parametry wybranej diety przed doborem potraw",
+            "Wyszukuje historycznie stosowane układy jadłospisów",
+            "Wskazuje brakujące lub sprzeczne parametry"
+          ]
+        }
+      },
+      {
+        "id": "historical-compliance",
+        "name": {
+          "en": "Historical diet compliance report",
+          "pl": "Historyczny raport zgodności diet"
+        },
+        "category": {
+          "en": "Historical analysis",
+          "pl": "Analiza historyczna"
+        },
+        "price": "12 parameters checked",
+        "criteria": {
+          "task": [
+            "parameter-check"
+          ],
+          "history": [
+            "30-days",
+            "same-season",
+            "selected-period",
+            "all-history"
+          ],
+          "output": [
+            "comparison-report",
+            "dish-cost-list"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Checks whether dishes and menus appeared in the selected period",
+            "Compares diet parameters across historical menus",
+            "Produces a traceable basis for dietitian review"
+          ],
+          "pl": [
+            "Sprawdza, czy potrawy i jadłospisy występowały w wybranym okresie",
+            "Porównuje parametry diet w historycznych jadłospisach",
+            "Tworzy możliwą do prześledzenia podstawę do kontroli dietetyka"
+          ]
+        }
+      }
+    ],
+    "actions": {
+      "priority": {
+        "en": "Generate the selected menu and send it for dietitian approval",
+        "pl": "Wygeneruj wybrany jadłospis i przekaż go do akceptacji dietetyka"
+      },
+      "qualified": {
+        "en": "Prepare a draft using historical menus, dishes and material costs",
+        "pl": "Przygotuj wersję roboczą na podstawie historycznych jadłospisów, potraw i kosztów surowców"
+      },
+      "warm": {
+        "en": "Request the missing diet parameters or target cost",
+        "pl": "Poproś o brakujące parametry diety lub docelowy koszt"
+      },
+      "cold": {
+        "en": "Show available diets, menus and historical examples",
+        "pl": "Pokaż dostępne diety, jadłospisy i przykłady historyczne"
+      }
+    }
+  },
+  {
+    "id": "cateringAnalytics",
+    "accent": "cyan",
+    "welcome": {
+      "en": "I can search historical catering data, verify whether an event occurred, analyse IN/OUT documents and forecast how many people will be fed on a selected day.",
+      "pl": "Mogę przeszukiwać historyczne dane żywieniowe, sprawdzać, czy dane zdarzenie wystąpiło, analizować dokumenty przychodu i rozchodu oraz prognozować liczbę żywionych na wybrany dzień."
+    },
+    "dataSources": [
+      {
+        "en": "Materials",
+        "pl": "Surowce"
+      },
+      {
+        "en": "Dishes",
+        "pl": "Potrawy"
+      },
+      {
+        "en": "Diets",
+        "pl": "Diety"
+      },
+      {
+        "en": "Menus",
+        "pl": "Jadłospisy"
+      },
+      {
+        "en": "Meals",
+        "pl": "Posiłki"
+      },
+      {
+        "en": "IN/OUT documents",
+        "pl": "Dokumenty przychodu/rozchodu"
+      },
+      {
+        "en": "Fed counts",
+        "pl": "Liczba żywionych"
+      }
+    ],
+    "ui": {
+      "assistantStatus": {
+        "en": "Historical data and forecasting demo",
+        "pl": "Demo danych historycznych i prognozowania"
+      },
+      "scoreLabel": {
+        "en": "Query readiness",
+        "pl": "Gotowość zapytania"
+      },
+      "potentialLabel": {
+        "en": "Analysis priority",
+        "pl": "Priorytet analizy"
+      },
+      "recommendationLabel": {
+        "en": "Suggested report",
+        "pl": "Sugerowany raport"
+      },
+      "contactPrompt": {
+        "en": "Recommended system action",
+        "pl": "Rekomendowane działanie systemu"
+      },
+      "completionMessage": {
+        "en": "The analytical request is complete. Below is the report or forecast the assistant would prepare from historical records.",
+        "pl": "Zapytanie analityczne jest kompletne. Poniżej znajduje się raport lub prognoza, którą asystent przygotowałby z danych historycznych."
+      },
+      "emptyHint": {
+        "en": "Choose the first option to define the historical question or forecast.",
+        "pl": "Wybierz pierwszą opcję, aby określić pytanie historyczne lub prognozę."
+      },
+      "dimensionLabels": {
+        "fit": {
+          "en": "Coverage",
+          "pl": "Zakres"
+        },
+        "intent": {
+          "en": "Specificity",
+          "pl": "Precyzja"
+        },
+        "urgency": {
+          "en": "Priority",
+          "pl": "Priorytet"
+        }
+      },
+      "tierLabels": {
+        "cold": {
+          "en": "Exploratory",
+          "pl": "Wstępne"
+        },
+        "warm": {
+          "en": "Defined",
+          "pl": "Określone"
+        },
+        "qualified": {
+          "en": "Ready",
+          "pl": "Gotowe"
+        },
+        "priority": {
+          "en": "Priority",
+          "pl": "Priorytetowe"
+        }
+      }
+    },
+    "steps": [
+      {
+        "id": "analysis",
+        "question": {
+          "en": "What information do you need?",
+          "pl": "Jakiej informacji potrzebujesz?"
+        },
+        "options": [
+          {
+            "value": "fed-forecast",
+            "label": {
+              "en": "How many people will be fed on a selected day?",
+              "pl": "Ile osób będzie żywionych w wybranym dniu?"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 10,
+              "urgency": 9
+            }
+          },
+          {
+            "value": "historical-occurrence",
+            "label": {
+              "en": "Check whether something occurred historically",
+              "pl": "Sprawdź, czy coś wystąpiło w historii"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "document-movements",
+            "label": {
+              "en": "Analyse material and IN/OUT document movements",
+              "pl": "Przeanalizuj ruchy surowców i dokumentów przychodu/rozchodu"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "meal-history",
+            "label": {
+              "en": "Analyse meal, dish or menu history",
+              "pl": "Przeanalizuj historię posiłków, potraw lub jadłospisów"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "period",
+        "question": {
+          "en": "Which date range should be analysed?",
+          "pl": "Jaki zakres dat należy przeanalizować?"
+        },
+        "options": [
+          {
+            "value": "selected-day",
+            "label": {
+              "en": "One selected day",
+              "pl": "Jeden wybrany dzień"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 9,
+              "urgency": 8
+            }
+          },
+          {
+            "value": "30-days",
+            "label": {
+              "en": "Last 30 days",
+              "pl": "Ostatnie 30 dni"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 7,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "same-period",
+            "label": {
+              "en": "Same period last year",
+              "pl": "Ten sam okres w poprzednim roku"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "custom-period",
+            "label": {
+              "en": "Custom historical period",
+              "pl": "Własny okres historyczny"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "question": {
+          "en": "What should the query cover?",
+          "pl": "Jaki zakres powinno obejmować zapytanie?"
+        },
+        "options": [
+          {
+            "value": "all-units",
+            "label": {
+              "en": "All kitchens and units",
+              "pl": "Wszystkie kuchnie i jednostki"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 7,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "single-unit",
+            "label": {
+              "en": "One kitchen or canteen",
+              "pl": "Jedna kuchnia lub stołówka"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 7
+            }
+          },
+          {
+            "value": "single-diet",
+            "label": {
+              "en": "One selected diet",
+              "pl": "Jedna wybrana dieta"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "single-meal",
+            "label": {
+              "en": "One meal or dish",
+              "pl": "Jeden posiłek lub potrawa"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail",
+        "question": {
+          "en": "How detailed should the result be?",
+          "pl": "Jak szczegółowy powinien być wynik?"
+        },
+        "options": [
+          {
+            "value": "summary",
+            "label": {
+              "en": "Management summary",
+              "pl": "Podsumowanie zarządcze"
+            },
+            "score": {
+              "fit": 7,
+              "intent": 6,
+              "urgency": 5
+            }
+          },
+          {
+            "value": "daily-breakdown",
+            "label": {
+              "en": "Daily breakdown",
+              "pl": "Rozbicie dzienne"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 8,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "comparison",
+            "label": {
+              "en": "Compare periods",
+              "pl": "Porównanie okresów"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "anomalies",
+            "label": {
+              "en": "Show anomalies and unusual values",
+              "pl": "Pokaż anomalie i nietypowe wartości"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "output",
+        "question": {
+          "en": "What should the assistant produce?",
+          "pl": "Co asystent powinien przygotować?"
+        },
+        "options": [
+          {
+            "value": "screen-report",
+            "label": {
+              "en": "Interactive on-screen report",
+              "pl": "Interaktywny raport na ekranie"
+            },
+            "score": {
+              "fit": 8,
+              "intent": 8,
+              "urgency": 6
+            }
+          },
+          {
+            "value": "export",
+            "label": {
+              "en": "Excel or PDF export",
+              "pl": "Eksport do Excela lub PDF"
+            },
+            "score": {
+              "fit": 9,
+              "intent": 9,
+              "urgency": 7
+            }
+          },
+          {
+            "value": "forecast",
+            "label": {
+              "en": "Forecast with confidence range",
+              "pl": "Prognoza z zakresem ufności"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 10,
+              "urgency": 9
+            }
+          },
+          {
+            "value": "alert",
+            "label": {
+              "en": "Alert when a condition is met",
+              "pl": "Alert po spełnieniu warunku"
+            },
+            "score": {
+              "fit": 10,
+              "intent": 9,
+              "urgency": 10
+            }
+          }
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "fed-count-forecast",
+        "name": {
+          "en": "Fed-count forecast for the selected day",
+          "pl": "Prognoza liczby żywionych na wybrany dzień"
+        },
+        "category": {
+          "en": "Operational demand forecast",
+          "pl": "Operacyjna prognoza zapotrzebowania"
+        },
+        "price": "Expected: 1,248 people ± 6%",
+        "criteria": {
+          "analysis": [
+            "fed-forecast"
+          ],
+          "period": [
+            "selected-day",
+            "same-period"
+          ],
+          "detail": [
+            "summary",
+            "daily-breakdown",
+            "comparison"
+          ],
+          "output": [
+            "forecast",
+            "screen-report",
+            "export"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Uses historical fed counts for comparable days",
+            "Can include diet, unit and meal distribution",
+            "Returns a forecast with a confidence range"
+          ],
+          "pl": [
+            "Wykorzystuje historyczną liczbę żywionych dla porównywalnych dni",
+            "Może uwzględnić podział na diety, jednostki i posiłki",
+            "Zwraca prognozę wraz z zakresem ufności"
+          ]
+        }
+      },
+      {
+        "id": "historical-occurrence-report",
+        "name": {
+          "en": "Historical occurrence and traceability report",
+          "pl": "Raport historycznego występowania i identyfikowalności"
+        },
+        "category": {
+          "en": "Historical data search",
+          "pl": "Wyszukiwanie danych historycznych"
+        },
+        "price": "Materials · dishes · diets · menus · meals",
+        "criteria": {
+          "analysis": [
+            "historical-occurrence",
+            "meal-history"
+          ],
+          "period": [
+            "30-days",
+            "same-period",
+            "custom-period"
+          ],
+          "scope": [
+            "all-units",
+            "single-unit",
+            "single-diet",
+            "single-meal"
+          ],
+          "output": [
+            "screen-report",
+            "export"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Checks whether a material, dish, diet, menu or meal appeared in the selected period",
+            "Links results to dates and operating units",
+            "Provides a clear historical evidence trail"
+          ],
+          "pl": [
+            "Sprawdza, czy surowiec, potrawa, dieta, jadłospis lub posiłek wystąpił w wybranym okresie",
+            "Łączy wyniki z datami i jednostkami organizacyjnymi",
+            "Zapewnia czytelny ślad danych historycznych"
+          ]
+        }
+      },
+      {
+        "id": "document-audit",
+        "name": {
+          "en": "Material and IN/OUT document movement audit",
+          "pl": "Audyt ruchów surowców i dokumentów przychodu/rozchodu"
+        },
+        "category": {
+          "en": "Inventory and document analysis",
+          "pl": "Analiza magazynowa i dokumentowa"
+        },
+        "price": "Potential anomalies detected: 3",
+        "criteria": {
+          "analysis": [
+            "document-movements"
+          ],
+          "period": [
+            "30-days",
+            "same-period",
+            "custom-period"
+          ],
+          "detail": [
+            "comparison",
+            "anomalies",
+            "daily-breakdown"
+          ],
+          "output": [
+            "screen-report",
+            "export",
+            "alert"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Connects material movements with IN/OUT documents",
+            "Highlights unusual quantities and missing relationships",
+            "Can trigger an alert when configured thresholds are exceeded"
+          ],
+          "pl": [
+            "Łączy ruchy surowców z dokumentami przychodu i rozchodu",
+            "Wskazuje nietypowe ilości i brakujące powiązania",
+            "Może uruchomić alert po przekroczeniu ustalonych progów"
+          ]
+        }
+      },
+      {
+        "id": "meal-demand-comparison",
+        "name": {
+          "en": "Meal demand and menu comparison",
+          "pl": "Porównanie zapotrzebowania na posiłki i jadłospisów"
+        },
+        "category": {
+          "en": "Trend and period comparison",
+          "pl": "Analiza trendów i okresów"
+        },
+        "price": "Period-over-period change: +4.7%",
+        "criteria": {
+          "analysis": [
+            "meal-history",
+            "fed-forecast"
+          ],
+          "period": [
+            "same-period",
+            "custom-period",
+            "30-days"
+          ],
+          "detail": [
+            "comparison",
+            "daily-breakdown"
+          ],
+          "output": [
+            "screen-report",
+            "export",
+            "forecast"
+          ]
+        },
+        "reasons": {
+          "en": [
+            "Compares meals, dishes and menus between periods",
+            "Shows changes in fed counts and diet distribution",
+            "Supports planning for future purchasing and production"
+          ],
+          "pl": [
+            "Porównuje posiłki, potrawy i jadłospisy między okresami",
+            "Pokazuje zmiany liczby żywionych i rozkładu diet",
+            "Wspiera planowanie przyszłych zakupów i produkcji"
+          ]
+        }
+      }
+    ],
+    "actions": {
+      "priority": {
+        "en": "Generate the forecast or report now and flag anomalies for operational review",
+        "pl": "Wygeneruj prognozę lub raport i oznacz anomalie do weryfikacji operacyjnej"
+      },
+      "qualified": {
+        "en": "Create the selected analysis and compare it with the historical baseline",
+        "pl": "Utwórz wybraną analizę i porównaj ją z bazą historyczną"
+      },
+      "warm": {
+        "en": "Confirm the date, unit and reporting scope before running the query",
+        "pl": "Potwierdź datę, jednostkę i zakres raportu przed uruchomieniem zapytania"
+      },
+      "cold": {
+        "en": "Start with a summary of the available historical data",
+        "pl": "Rozpocznij od podsumowania dostępnych danych historycznych"
+      }
+    }
+  }
+]
